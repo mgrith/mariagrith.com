@@ -13,15 +13,14 @@ weight = 30
 
 +++
 
-1. [Group Factors in Single Stock Options](/publication/group_factors_options/)  
+1. *Group Factors in Single Stock Options*  
    Maria Grith, Marina Khismatullina, Wendun Wang, Bernhard van der Sluis
 
-2. [FuncBART: Bayesian Additive Regression Trees with Splits on Functional Covariates](/publication/funcbart/)  
+2. *FuncBART: Bayesian Additive Regression Trees with Splits on Functional Covariates*  
    Maria Grith, Eoghan O'Neill, Anastasija Tetereva, Jiahao Cao, Guanyu Hu
 
-3. [Spectral Networks for Time Series with Scale-specific Factors Adjustment](/publication/spectral_networks/)  
+3. *Spectral Networks for Time Series with Scale-specific Factors Adjustment*  
    Maria Grith, Petre Caraiani
 
-4. [Predictable Factors for Surface Data](/publication/predictable_factors_surfaces/)  
+4. *Predictable Factors for Surface Data*  
    Maria Grith, Sven Otto, Maryam Al Alawi
-

@@ -45,4 +45,4 @@ I am an Associate Professor in the Finance Department of Neoma Business School. 
 
 My work focuses on developing statistical methods for analyzing dynamic high-dimensional data. I utilize nonparametric statistics, functional data analysis, machine learning, and graphical models in my research. My primary applications are in finance, with a particular interest in asset pricing, option pricing, risk management, and digital finance.
 
-This is my [curriculum vitae](M_Grith_Curriculum_Vitae.pdf).
+This is my [curriculum vitae](Curriculum_Vitae_Grith_20261101.pdf).

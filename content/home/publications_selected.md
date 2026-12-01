@@ -6,7 +6,7 @@
 date = "2016-11-12T00:00:00"
 draft = false
 
-title = "Selected Work"
+title = "Publications"
 subtitle = ""
 widget = "publications_selected"
 

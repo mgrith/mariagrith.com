@@ -5,11 +5,11 @@
 date = "2016-11-12T00:00:00"
 draft = false
 
-title = "Publication List"
+title = "Working Papers"
 subtitle = ""
 widget = "publications"
 
-pub_titles = ["Publications", "Working Papers", "Book Chapters"]
+pub_titles = ["Working Papers"]
 # TODO loop over categories, use index to look up which pub to include
 
 # Order that this section will appear in.
